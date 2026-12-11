@@ -1,0 +1,16 @@
+.venv/              — виртуальное окружение
+__pycache__/        — кэш Python
+*.pyc               — скомпилированные файлы
+.env                — секреты и переменные окружения
+*.log               — лог-файлы
+dist/               — собранные пакеты
+build/              — директория сборки
+.idea/              — IDE JetBrains
+.vscode/            — VS Code
+.metrics/           — отчёты crapper/dryer/mutator
+.pytest_cache/      — кэш pytest
+.ruff_cache/        — кэш ruff
+git_python_cheatsheet.md
+instance/
+*.db
+*.sqlite3
