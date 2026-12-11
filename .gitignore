@@ -14,3 +14,4 @@ git_python_cheatsheet.md
 instance/
 *.db
 *.sqlite3
+__pycache__/
